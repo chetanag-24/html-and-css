@@ -1,0 +1,48 @@
+/* #box1{
+    height:100px;
+    weight:100px;
+    background-color: green;
+    font-size: 10px;
+}
+#box2{
+    height:50px;
+    width:30%;
+    background-color: blueviolet;
+    margin-left: 10%;
+    font-size: 2em;
+} */
+div{
+    height: 100px;
+    width:100px;
+    background-color: aqua;
+    border:2px  solid black;
+    display: inline-block;
+}
+/* #box1{
+    position: static;
+}
+#box2{
+    position: relative;
+    top:10px;
+    left:10px;
+    z-index: 1;
+
+}
+#box3{
+    position: sticky;
+    top:0%;
+    z-index: -1
+}
+
+#box4{
+    position: fixed;
+    right:10px;
+    left:20px;
+    top:0%;
+
+} */
+
+#body{
+    background-image: url("javier-patino-loira-4FBLVZ8iRRM-unsplash.jpg");
+    height: 500px;
+}

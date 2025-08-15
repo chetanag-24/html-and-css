@@ -1,0 +1,24 @@
+ h1{
+    position: relative;
+    width:max-content;
+ }
+
+
+ h1::before{
+   content: '';
+   background: linear-gradient(to left,blue,rgb(222, 31, 178));
+   border-radius: 100px;
+   color:blue;
+   height:2px;
+   width:170px;
+   position: absolute;
+   bottom:0;
+   left:0;
+   transition: 0.2s;
+   /* overflow: hidden; */
+}
+
+h1:hover::before{
+    left: 100%;
+    width: 0%;
+}

@@ -1,0 +1,53 @@
+html,body{
+   width:100%;
+   height:100%;
+
+}
+
+/* 
+#box{
+    height: 300px;
+    width:300px;
+    background-color: rgb(203, 183, 187);
+} */
+/* #inner{
+
+    height:50vh;
+    width:50%;
+    background-color: aqua;
+}
+
+h1{
+    font-size: 9vmin;
+} */
+.parent{
+    
+
+     height: 100%;
+    width: 100%;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+   
+    justify-content: space-evenly;
+    /* flex-wrap: wrap; */
+    /* flex-direction: column; */
+
+    
+    
+
+}
+
+ .child1{
+    height:300px;
+    width:300px;
+    background-color: crimson;
+    border:2px solid black;
+} 
+
+ .child2{
+    height:300px;
+    width:300px;
+    background-color: crimson;
+    border:2px solid black;
+} 
